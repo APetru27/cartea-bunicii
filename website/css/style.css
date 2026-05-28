@@ -1,0 +1,19 @@
+body {
+
+    background:
+        linear-gradient(
+            rgba(255,255,255,0.88),
+            rgba(255,255,255,0.88)
+        ),
+
+        url('../images/background.jpg');
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-attachment: fixed;
+
+    font-family: 'Poppins', sans-serif;
+
+}
